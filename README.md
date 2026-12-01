@@ -241,14 +241,6 @@ Local runs write `site/data/`, which Git ignores.
 
 ---
 
-## The honor system
-
-- The score comes from tests that live in your own repository. Nothing stops
-  you from editing them, so the page shows a check for each course: "tests
-  unchanged from the course release" or a warning if they differ.
-- The reference solutions are **not** tracked by Git. Locally, they are kept
-  as a gitignored backup archive (`solutions.zip`). Keep them out of Git:
-  anything you commit to a public repository is visible to everyone.
 
 ## Troubleshooting
 
